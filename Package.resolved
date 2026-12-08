@@ -47,6 +47,15 @@
         }
       },
       {
+        "package": "CSQLite",
+        "repositoryURL": "https://github.com/stephencelis/CSQLite.git",
+        "state": {
+          "branch": null,
+          "revision": "9106e983d5e3d5149ee35281ec089484b0def018",
+          "version": "0.0.3"
+        }
+      },
+      {
         "package": "grpc-swift",
         "repositoryURL": "https://github.com/grpc/grpc-swift.git",
         "state": {
@@ -71,15 +80,6 @@
           "branch": null,
           "revision": "6a2c29d53ff0b543b551b2221538bd3d0206c6d6",
           "version": "1.15.0"
-        }
-      },
-      {
-        "package": "Opentracing",
-        "repositoryURL": "https://github.com/undefinedlabs/opentracing-objc",
-        "state": {
-          "branch": null,
-          "revision": "18c1a35ca966236cee0c5a714a51a73ff33384c1",
-          "version": "0.5.2"
         }
       },
       {
@@ -240,8 +240,8 @@
         "repositoryURL": "https://github.com/apple/swift-nio-http2.git",
         "state": {
           "branch": null,
-          "revision": "61d1b44f6e4e118792be1cff88ee2bc0267c6f9a",
-          "version": "1.44.0"
+          "revision": "bf446775a1683f5dc13240f56de2f9c55c299431",
+          "version": "1.46.1"
         }
       },
       {
@@ -305,15 +305,6 @@
           "branch": null,
           "revision": "395a77f0aa927f0ff73941d7ac35f2b46d47c9db",
           "version": "1.6.3"
-        }
-      },
-      {
-        "package": "Thrift",
-        "repositoryURL": "https://github.com/undefinedlabs/Thrift-Swift",
-        "state": {
-          "branch": null,
-          "revision": "18ff09e6b30e589ed38f90a1af23e193b8ecef8e",
-          "version": "1.1.2"
         }
       }
     ]
